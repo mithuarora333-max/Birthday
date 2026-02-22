@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Gift</title>
+
+    <style>
+        body {
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .gift-container {
+            position: relative;
+            width: 380px;
+            height: auto;
+        }
+
+        .gift-box {
+            background: white;
+            width: 350px;
+            padding: 30px 25px;
+            text-align: center;
+            border: 6px solid red;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Front Lid */
+        .lid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: red;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.8s ease, opacity 0.8s ease;
+            z-index: 2;
+        }
+
+        /* Hover Effect */
+        .gift-container:hover .lid {
+            transform: translateY(-120%);
+            opacity: 0;
+        }
+
+        h1 {
+            color: red;
+            margin: 10px 0;
+        }
+
+        h3 {
+            margin: 6px 0;
+        }
+
+        .top-text {
+            color: maroon;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="gift-container">
+
+        <div class="lid">
+            🎁 Open Me Motuuuu 🎁
+        </div>
+
+        <div class="gift-box">
+            <h3 class="top-text">
+                To the most beautiful girl in the World.
+            </h3>
+
+            <h1>
+                Happy Birthday My Love!
+            </h1>
+
+            <h3>I always want you to achieve greatness in your life and stay happy.</h3>
+            <h3>You make my life happy every single day.</h3>
+            <h3>I'm so lucky to have you.</h3>
+            <h3>You are my favorite notification.</h3>
+            <h3>May this year bring you closer to every dream your heart secretly wishes for.</h3>
+            <h3>You are my today, my tomorrow and my forever.</h3>
+            <h3><b>Love You!</b></h3>
+        </div>
+
+    </div>
+
+</body>
+</html>
